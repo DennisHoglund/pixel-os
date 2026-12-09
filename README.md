@@ -25,3 +25,5 @@ Tab kompletterar, ↑↓ bläddrar i historiken. På mobilen finns snabbknappar 
 ## Driftsätt
 
 Settings → Pages → Deploy from branch → `main` / root.
+
+Utvecklad på Fedora KDE (ThinkPad T14).
