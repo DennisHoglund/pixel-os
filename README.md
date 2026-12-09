@@ -22,6 +22,17 @@ Tab kompletterar, ↑↓ bläddrar i historiken. På mobilen finns snabbknappar 
 - Data från GitHubs publika API (`/users/DennisHoglund/repos`), ingen nyckel. Max 60 anrop/timme, så svaren cachas 5 min i localStorage – och visas offline.
 - Service worker cachar själva appen.
 
+## Köra lokalt
+
+Inget byggsteg – det räcker med en statisk webbserver i repots rot:
+
+```
+python3 -m http.server 8000
+```
+
+Öppna http://localhost:8000/. Projektlistan hämtas från GitHubs API, så det behövs nät första gången.
+Service workern kan hålla kvar gamla filer – gör en hård omladdning eller töm den i utvecklarverktygen om ändringar inte syns.
+
 ## Driftsätt
 
 Settings → Pages → Deploy from branch → `main` / root.
